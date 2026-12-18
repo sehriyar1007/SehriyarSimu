@@ -1,0 +1,1 @@
+{"name":"sehriyar-simulasyonu","private":true,"type":"module","scripts":{"test":"node test/engine.test.mjs && node test/api.test.mjs"},"dependencies":{"@netlify/blobs":"^11.1.0"}}
